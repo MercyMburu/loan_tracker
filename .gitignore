@@ -1,0 +1,10 @@
+# Ignore Python cache and compiled files
+__pycache__/
+*.pyc
+
+# Ignore data file so real loan records don't get pushed
+loans.csv
+
+# Ignore virtual environment
+bot/
+.env
